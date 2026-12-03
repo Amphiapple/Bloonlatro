@@ -548,7 +548,7 @@ SMODS.Joker { --Symphonic Resonance
                 if v.config.center ~= G.P_CENTERS.c_base and not v.debuff and not v.vampired then
                     enhanced[#enhanced+1] = v
                     v.vampired = true
-                    v.tranced = true
+                    v.return_to_hand = true
                     v:set_ability(G.P_CENTERS.c_base, nil, true)
                     G.E_MANAGER:add_event(Event({
                         func = function()
@@ -596,7 +596,7 @@ SMODS.Joker { --The Final Harmonic
         if context.before and not context.blueprint then
             for k, v in ipairs(context.scoring_hand) do
                 if v.config.center ~= G.P_CENTERS.c_base and not v.debuff and not v.vampired then
-                    v.tranced = true
+                    v.return_to_hand = true
                 end
             end
         end

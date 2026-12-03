@@ -1,14 +1,13 @@
 Added Cards:
 
-
-General Changes:
-
+- Bloonscrappers!
 
 Balance Changes:
 - Faster Shooting (Tack) chips 48 > 32, mult 4 > 5
 - Even Faster Shooting reworked: now gives 40 chips and 6 mult
 - Even Faster Shooting effect moved to Tack Sprayer
 - MOAB shove no longer scores 0 chips on extra hands
+- Ballistic Obliteration Missile Bunker Xmult gain 0.75 > 1
 
 Fixes:
 - Churchill deck no longer crashes the game

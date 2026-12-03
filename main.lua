@@ -133,6 +133,7 @@ local jokers = {
     'village',
     'engi',
     'beast',
+    'scrapper',
     'other',
     'legendary',
 }
