@@ -390,8 +390,8 @@ return {
                 name = 'Spin the Wheel',
                 text = {
                     '{C:green}#1# in #2#{} chance to',
-                    'upgrade all {C:attention}Jokers{}',
-                    'to the next tier',
+                    'upgrade {C:attention}#3#{} selected {C:attention}Joker{}',
+                    'by up to {C:attention}#4#{} tiers',
                 }
             },
             c_bloons_upgrade_select = {

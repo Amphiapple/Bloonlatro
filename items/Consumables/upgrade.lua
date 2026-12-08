@@ -431,42 +431,40 @@ SMODS.Consumable { --Wheel Upgrade
     name = 'Spin the Wheel',
     atlas = 'Consumable',
     pos = { x = 9, y = 4 },
-    config = { num = 1, denom = 4 },
+    config = { num = 1, denom = 4, max_highlighted = 1, tiers = 3 },
 
     loc_vars = function(self, info_queue, card)
         local n, d = SMODS.get_probability_vars(card, card.ability.num, card.ability.denom, 'upgrade_wheel')
-        return { vars = { n, d } }
+        return { vars = { n, d, card.ability.max_highlighted, card.ability.tiers } }
     end,
     can_use = function(self, card)
-        local usable = false
-        for k, v in ipairs(G.jokers.cards) do
-            if BTD.get_tower_upgrade(v, nil, nil, nil, 0, 1) ~= nil then
-                usable = true
-            end
-        end
-        return usable
+        return 1 <= #G.jokers.highlighted and #G.jokers.highlighted <= card.ability.max_highlighted and BTD.get_tower_upgrade(G.jokers.highlighted[1], nil, nil, nil, 0, card.ability.tiers) ~= nil
     end,
     use = function(self, card, area)
         if SMODS.pseudorandom_probability(card, 'upgrade_wheel', card.ability.num, card.ability.denom, 'upgrade_wheel') then
-            local eligible_jokers = {}
-            for k, v in ipairs(G.jokers.cards) do
-                if BTD.get_tower_upgrade(v, nil, nil, nil, 0, 1) ~= nil then
-                    table.insert(eligible_jokers, v)
-                end
-            end
-            for k, v in ipairs(eligible_jokers) do
             G.E_MANAGER:add_event(Event({
-                trigger = 'immediate',
+                trigger = 'after',
+                delay = 0.4,
                 func = function()
-                    local start_joker = v
-                    local end_key = BTD.get_tower_upgrade(start_joker, nil, nil, nil, 0, 1)
+                    local start_joker = G.jokers.highlighted[1]
+                    local end_key = BTD.get_tower_upgrade(start_joker, nil, nil, nil, 0, card.ability.tiers)
                     if end_key then
                         BTD.upgrade_tower(start_joker, end_key, nil)
                     end
+                    play_sound('tarot1')
+                    card:juice_up(0.3, 0.5)
                     return true
                 end
             }))
-        end
+            G.E_MANAGER:add_event(Event({
+                trigger = 'after',
+                delay = 0.2,
+                func = function()
+                    G.jokers:unhighlight_all();
+                    return true
+                end
+            }))
+            delay(0.5)
         else
             G.E_MANAGER:add_event(Event({
                 trigger = 'after',

@@ -8,7 +8,7 @@
     blueprint_compat = false,
     config = {
         tower_info = { base = "Banana Farm", category = "support", path = 0, tier = 0 },
-        extra = { money = 2 } --Variables: money = current end of round dollars
+        extra = { money = 2 } --Variables: money = end of round dollars
     },
 
     loc_vars = function(self, info_queue, card)
@@ -29,7 +29,7 @@ SMODS.Joker { --Increased Production
     blueprint_compat = false,
     config = {
         tower_info = { base = "Banana Farm", category = "support", path = 1, tier = 1 },
-        extra = { money = 3 } --Variables: money = current end of round dollars
+        extra = { money = 3 } --Variables: money = end of round dollars
     },
 
     loc_vars = function(self, info_queue, card)
@@ -50,7 +50,7 @@ SMODS.Joker { --Greater Production
     blueprint_compat = false,
     config = {
         tower_info = { base = "Banana Farm", category = "support", path = 1, tier = 2 },
-        extra = { money = 4 } --Variables: money = current end of round dollars
+        extra = { money = 4 } --Variables: money = end of round dollars
     },
 
     loc_vars = function(self, info_queue, card)

@@ -8,6 +8,7 @@ Balance Changes:
 - Even Faster Shooting effect moved to Tack Sprayer
 - MOAB shove no longer scores 0 chips on extra hands
 - Ballistic Obliteration Missile Bunker Xmult gain 0.75 > 1
+- Spin The Wheel now upgrades 1 joker by 3 tiers instead of all jokers by 1 tier
 
 Fixes:
 - Churchill deck no longer crashes the game
