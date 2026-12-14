@@ -143,11 +143,6 @@ JokerDisplay.Definitions["j_bloons_faster_throwing"] = { --Faster Throwing
 }
 
 JokerDisplay.Definitions["j_bloons_acid_pools"] = { --Acid Pools
-    text = {
-        { text = "+" },
-        { ref_table = "card.ability.extra", ref_value = "count", retrigger_type = "mult" }
-    },
-    text_config = { colour = G.C.SECONDARY_SET.Tarot },
 }
 
 JokerDisplay.Definitions["j_bloons_lead_to_gold"] = { --Lead to Gold
