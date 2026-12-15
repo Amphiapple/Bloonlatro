@@ -11,7 +11,8 @@ Balance Changes:
 - Spin The Wheel now upgrades 1 joker by 3 tiers instead of all jokers by 1 tier
 
 Fixes:
-- Acid Pools JokerDisplay fix
+- Acid Pools JokerDisplay fix 
 - Churchill deck no longer crashes the game
+- Updated bans for challenges and Bosses
 - Adjustments to folder name capitalization so certain systems can load content
 - Text fixes and clarifications
