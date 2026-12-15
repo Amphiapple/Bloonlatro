@@ -66,17 +66,17 @@ JokerDisplay.Definitions["j_bloons_pursuit"] = { --Pursuit
     },
     calc_function = function(card)
         local text, _, scoring_hand = JokerDisplay.evaluate_hand()
-        local number_cards = {}
+        local face_cards = {}
         if text ~= 'Unknown' then
             for _, scoring_card in pairs(scoring_hand) do
                 if scoring_card:is_face() then
-                    table.insert(number_cards, scoring_card)
+                    table.insert(face_cards, scoring_card)
                 end
             end
         end
-        local last_number = JokerDisplay.calculate_rightmost_card(number_cards)
-        card.joker_display_values.Xmult = last_number and
-            (card.ability.extra.Xmult ^ JokerDisplay.calculate_card_triggers(last_number, scoring_hand)) or 1
+        local last_face = JokerDisplay.calculate_rightmost_card(face_cards)
+        card.joker_display_values.Xmult = last_face and
+            (card.ability.extra.Xmult ^ JokerDisplay.calculate_card_triggers(last_face, scoring_hand)) or 1
         card.joker_display_values.localized_text = localize("k_face_cards")
     end
 }

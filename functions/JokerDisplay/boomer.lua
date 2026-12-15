@@ -155,14 +155,13 @@ JokerDisplay.Definitions["j_bloons_moab_press"] = { --MOAB Press
         { ref_table = "card.joker_display_values", ref_value = "active_text" },
     },
     calc_function = function(card)
-        local boss_active = G.GAME and G.GAME.blind and G.GAME.blind.get_type and
-                ((not G.GAME.blind.disabled) and (G.GAME.blind:get_type() == 'Boss'))
+        local boss_active = G.GAME and G.GAME.blind and G.GAME.blind.get_type and G.GAME.blind:get_type() == 'Boss'
         card.joker_display_values.active = boss_active
         card.joker_display_values.active_text = localize(boss_active and 'k_active' or 'ph_no_boss_active')
     end,
     retrigger_function = function(playing_card, scoring_hand, held_in_hand, joker_card)
         if held_in_hand then return 0 end
-        return SMODS.in_scoring(playing_card, scoring_hand) and joker_card.ability.extra.retrigger * JokerDisplay.calculate_joker_triggers(joker_card) or 0
+        return G.GAME.blind:get_type() == 'Boss' and SMODS.in_scoring(playing_card, scoring_hand) and joker_card.ability.extra.retrigger * JokerDisplay.calculate_joker_triggers(joker_card) or 0
     end,
     style_function = function(card, text, reminder_text, extra)
         if reminder_text and reminder_text.children[1] and card.joker_display_values then
