@@ -14,3 +14,4 @@ Fixes:
 - Acid Pools JokerDisplay fix
 - Churchill deck no longer crashes the game
 - Adjustments to folder name capitalization so certain systems can load content
+- Text fixes and clarifications

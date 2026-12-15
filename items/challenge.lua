@@ -53,7 +53,6 @@ local crash_of_the_titans_cards = {
     {id = 'j_bloons_embrittlement'},
     {id = 'j_bloons_super_brittle'},
     {id = 'j_bloons_exploding_pineapple'},
-    {id = 'j_bloons_bomber_ace'},
     {id = 'j_bloons_burny_stuff'},
     {id = 'j_bloons_necromancer'},
     {id = 'j_bloons_summon_phoenix'},
@@ -66,6 +65,7 @@ local crash_of_the_titans_cards = {
     {id = 'j_bloons_bloon_trap'},
     {id = 'j_bloons_xxxl_trap'},
     {id = 'j_bloons_megalodon'},
+    {id = 'j_bloons_metal_muncher'},
     {id = 'j_bloons_glaive_dominus'},
     {id = 'v_magic_trick'},
     {id = 'v_illusion'},
@@ -111,6 +111,7 @@ local inflated_cards = {
     {id = 'j_bloons_arctic_wind'},
     {id = 'j_bloons_snowstorm'},
     {id = 'j_bloons_absolute_zero'},
+    {id = 'j_bloons_omni_scrapper'},
     {id = 'v_paint_brush'},
     {id = 'v_palette'},
 }
@@ -321,6 +322,7 @@ SMODS.Challenge {
             {id = 'j_luchador'},
             {id = 'j_chicot'},
             {id = 'j_bloons_cripple_moab'},
+            {id = 'j_bloons_molten_maw'},
             {id = 'j_bloons_herald_of_everfrost'},
         }
     },
@@ -604,6 +606,7 @@ SMODS.Challenge {
     restrictions = {
         banned_cards = {
             {id = 'j_bloons_grand_saboteur'},
+            {id = 'j_bloons_herald_of_everfrost'},
             {id = 'v_bloons_big_bloon_sabotage'},
             {id = 'v_bloons_big_bloon_blueprints'},
         },
@@ -763,6 +766,7 @@ SMODS.Challenge {
     restrictions = {
         banned_cards = {
             {id = 'j_bloons_grand_saboteur'},
+            {id = 'j_bloons_herald_of_everfrost'},
             {id = 'v_bloons_big_bloon_sabotage'},
             {id = 'v_bloons_big_bloon_blueprints'},
         },

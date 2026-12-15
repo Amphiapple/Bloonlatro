@@ -9,6 +9,7 @@ local function get_banned_cards(selected)
         { id = 'j_mr_bones' },
         { id = 'j_bloons_bomb_blitz' },
         { id = 'j_bloons_cripple_moab' },
+        { id = 'j_bloons_molten_maw' },
         { id = 'j_bloons_herald_of_everfrost' },
         { id = 'v_bloons_big_bloon_sabotage' },
         { id = 'v_bloons_big_bloon_blueprints' },
