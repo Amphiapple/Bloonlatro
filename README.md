@@ -2,6 +2,9 @@
 
 A Balatro mod that incorporates Bloons Tower Defense into the base game
 
+# Important note
+## DOES NOT WORK WITH STEAMODDED v26.1002! Please use v1.1814 instead
+
 # New Additions:
 
 Bloonscrappers have been added, with full upgrade paths!
