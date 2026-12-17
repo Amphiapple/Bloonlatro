@@ -3,7 +3,7 @@
 A Balatro mod that incorporates Bloons Tower Defense into the base game
 
 # Important note
-## DOES NOT WORK WITH STEAMODDED v26.1002! Please use v1.1814 instead
+## BOSSES DO NOT WORK WITH STEAMODDED v26.1002! Please use v1.1814 instead if you wish to play them
 
 # New Additions:
 
