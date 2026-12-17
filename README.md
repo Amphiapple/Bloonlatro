@@ -4,6 +4,8 @@ A Balatro mod that incorporates Bloons Tower Defense into the base game
 
 # New Additions:
 
+Bloonscrappers have been added, with full upgrade paths!
+
 ---
 
 Huge thanks to the Ninja Kiwi team for the amazing game BTD6
