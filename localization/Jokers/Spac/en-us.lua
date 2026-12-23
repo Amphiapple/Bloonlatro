@@ -47,7 +47,7 @@ return {
 			j_bloons_super_mines = {
 				name = 'Super Mines',
 				text = {
-					'Gives up to {X:mult,C:white}X#1#{}Mult',
+					'Gives up to {X:mult,C:white}X#1#{} Mult',
 					'depending on the number',
 					'of cards you draw',
 					'{C:inactive}(Currently {X:mult,C:white}X#2#{C:inactive} Mult{}',

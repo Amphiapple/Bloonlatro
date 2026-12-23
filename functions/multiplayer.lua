@@ -15,6 +15,7 @@ if next(SMODS.find_mod('Multiplayer')) or next(SMODS.find_mod('MultiplayerExperi
     }
     multiplayer_versus_bans = {
         {id = 'j_bloons_cripple_moab'},
+        {id = 'j_bloons_molten_maw'},
         {id = 'j_bloons_herald_of_everfrost'},
     }
 end

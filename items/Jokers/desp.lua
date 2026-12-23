@@ -338,7 +338,7 @@ SMODS.Joker { --Golden Justice
                         return true
                     end
                 }))
-                return true
+                return {remove = true}
             end
             return nil
         elseif context.end_of_round and context.individual and context.cardarea == G.hand and context.other_card.ability.name == 'Glass Card' and not context.other_card.debuff and not context.blueprint then
