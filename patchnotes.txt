@@ -1,19 +1,5 @@
 Added Cards:
 
-- Bloonscrappers!
-
 Balance Changes:
-- Faster Shooting (Tack) chips 48 > 32, mult 4 > 5
-- Even Faster Shooting reworked: now gives 40 chips and 6 mult
-- Even Faster Shooting effect moved to Tack Sprayer
-- MOAB shove no longer scores 0 chips on extra hands
-- Ballistic Obliteration Missile Bunker Xmult gain 0.75 > 1
-- Spin The Wheel now upgrades 1 joker by 3 tiers instead of all jokers by 1 tier
 
 Fixes:
-- Moab Press JokerDisplay should only display retriggers during Boss Blinds
-- Acid Pools JokerDisplay fix
-- Churchill deck no longer crashes the game
-- Updated bans for challenges and Bosses
-- Adjustments to folder name capitalization so certain systems can load content
-- Text fixes and clarifications
