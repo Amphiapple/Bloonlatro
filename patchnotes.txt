@@ -2,4 +2,7 @@ Added Cards:
 
 Balance Changes:
 
+-- Abyssal Warrior reworked
+-- Lord of the Abyss triggers on every trigger instead of just scoring
+
 Fixes:

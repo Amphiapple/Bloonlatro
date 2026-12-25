@@ -150,7 +150,7 @@ SMODS.Joker { --Abyssal Warrior
         return { vars = { card.ability.extra.mult } }
     end,
     calculate = function(self, card, context)
-        if context.post_trigger then
+        if context.post_trigger and G.STATE == G.STATES.HAND_PLAYED then
             local main_joker = context.blueprint_card or card
             local left_joker = nil
             local right_joker = nil
@@ -193,7 +193,7 @@ SMODS.Joker { --Lord of the Abyss
         return { vars = { card.ability.extra.Xmult } }
     end,
     calculate = function(self, card, context)
-        if context.post_trigger then
+        if context.post_trigger and G.STATE == G.STATES.HAND_PLAYED then
             local main_joker = context.blueprint_card or card
             local left_joker = nil
             local right_joker = nil
