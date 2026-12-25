@@ -42,23 +42,13 @@ JokerDisplay.Definitions["j_bloons_abyss_dweller"] = { --Abyss Dweller
 
 JokerDisplay.Definitions["j_bloons_abyssal_warrior"] = { --Abyssal Warrior
     text = {
-        {
-            border_nodes = {
-                { text = "X" },
-                { ref_table = "card.joker_display_values", ref_value = "Xmult", retrigger_type = "exp" }
-            }
-        }
+        { text = "+" },
+        { ref_table = "card.ability.extra", ref_value = "mult", retrigger_type = "mult", },
     },
-    calc_function = function(card)
-        local count = 1
-        if card ~= G.jokers.cards[1] then
-            count = count + 1
-        end
-        if card ~= G.jokers.cards[#G.jokers.cards] then
-            count = count + 1
-        end
-        card.joker_display_values.Xmult = card.ability.extra.Xmult ^ count
-    end
+    text_config = { colour = G.C.MULT },
+    reminder_text = {
+        { text = "(per trigger)" },
+    },
 }
 
 JokerDisplay.Definitions["j_bloons_lord_of_the_abyss"] = { --Lord of the Abyss

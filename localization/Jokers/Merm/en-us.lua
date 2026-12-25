@@ -35,16 +35,15 @@ return {
             j_bloons_abyssal_warrior = {
                 name = 'Abyssal Warrior',
                 text = {
-                    'Adjacent {C:attention}Jokers{}',
-                    'give {X:mult,C:white}X#1#{} Mult',
+                    'Gives {C:mult}+#1#{} Mult when',
+                    '{C:attention}Adjacent{} Jokers trigger',
                 }
             },
             j_bloons_lord_of_the_abyss = {
                 name = 'Lord of the Abyss',
                 text = {
                     'Gives {X:mult,C:white}X#1#{} Mult when',
-                    '{C:attention}Adjacent{} Jokers are scored',
-                    '{s:0.8}Lord of the Abyss excluded{}'
+                    '{C:attention}Adjacent{} Jokers trigger',
                 }
             },
             j_bloons_sharper_prongs = {
