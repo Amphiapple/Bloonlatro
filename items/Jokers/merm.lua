@@ -212,7 +212,7 @@ SMODS.Joker { --Lord of the Abyss
             if (left_joker and context.other_card == left_joker and left_joker.ability.name ~= 'Lord of the Abyss') or
                (right_joker and context.other_card == right_joker and right_joker.ability.name ~= 'Lord of the Abyss') then
                 for k, v in ipairs(return_list) do
-                    if context.other_ret.jokers[v] then
+                    if context.other_ret and context.other_ret.jokers and context.other_ret.jokers[v] then
                         return {
                             x_mult = card.ability.extra.Xmult,
                             card = main_joker
